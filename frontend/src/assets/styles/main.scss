@@ -1,0 +1,48 @@
+// 全局样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+// 页面容器
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+// 卡片样式
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+// 风险等级颜色
+.risk-low { color: #52c41a; }
+.risk-medium { color: #faad14; }
+.risk-high { color: #f5222d; }
+
+.risk-bg-low { background-color: #f6ffed; border-color: #b7eb8f; }
+.risk-bg-medium { background-color: #fffbe6; border-color: #ffe58f; }
+.risk-bg-high { background-color: #fff2f0; border-color: #ffccc7; }
+
+// 响应式
+@media (max-width: 768px) {
+  .page-container {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
